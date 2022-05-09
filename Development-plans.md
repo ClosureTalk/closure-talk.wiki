@@ -25,3 +25,4 @@
 
 - [ ] Full localization
 - [ ] More keyboard shortcuts
+- [ ] Mobile support
