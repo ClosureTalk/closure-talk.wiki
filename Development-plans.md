@@ -1,19 +1,3 @@
-## For beta release
-
-### Features
-
-- [x] Stamps
-- [x] Image attachments
-- [ ] Special chat items
-  - [ ] [BA] Relationship events
-  - [ ] [AK] Section separator
-- [ ] Custom name
-
-### Fixes
-
-- [x] Screenshot
-  - [x] [BA] Avatar is not circle
-
 ## For version 1.0
 
 ### Features
@@ -27,3 +11,19 @@
 - [ ] Full localization
 - [ ] More keyboard shortcuts
 - [ ] Mobile support
+
+## For beta release
+
+### Features
+
+- [x] Stamps
+- [x] Image attachments
+- [x] Special chat items
+  - [x] [BA] Relationship events
+  - [x] [AK] Section separator
+- [x] Custom name
+
+### Fixes
+
+- [x] Screenshot
+  - [x] [BA] Avatar is not circle
