@@ -2,8 +2,8 @@
 
 ### Features
 
-- [ ] Stamps
-- [ ] Image attachments
+- [x] Stamps
+- [x] Image attachments
 - [ ] Special chat items
   - [ ] [BA] Relationship events
   - [ ] [AK] Section separator
