@@ -7,18 +7,19 @@
 - [ ] Special chat items
   - [ ] [BA] Relationship events
   - [ ] [AK] Section separator
+- [ ] Custom name
 
 ### Fixes
 
-- [ ] Screenshot
-  - [ ] [BA] Avatar is not circle
+- [x] Screenshot
+  - [x] [BA] Avatar is not circle
 
 ## For version 1.0
 
 ### Features
 
 - [ ] Custom avatar
-- [ ] Undo chat actions (add, edit, delete)
+- [x] Undo chat actions (add, edit, delete)
 - [ ] Move chat items
 
 ### Improvements
