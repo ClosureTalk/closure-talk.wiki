@@ -2,14 +2,16 @@
 
 ### Features
 
-- [ ] Custom avatar
+- [x] Custom avatar
 - [x] Undo chat actions (add, edit, delete)
 - [ ] Move chat items
+- [ ] Renderer configuration
 
 ### Improvements
 
 - [ ] Full localization
-- [ ] More keyboard shortcuts
+  - [ ] Better help
+- [x] More keyboard shortcuts
 - [ ] Mobile support
 
 ## For beta release
