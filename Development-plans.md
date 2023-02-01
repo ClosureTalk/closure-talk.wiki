@@ -5,14 +5,14 @@
 - [x] Custom avatar
 - [x] Undo chat actions (add, edit, delete)
 - [ ] Move chat items
-- [ ] Renderer configuration
+- [x] Renderer configuration
 
 ### Improvements
 
 - [ ] Full localization
   - [ ] Better help
 - [x] More keyboard shortcuts
-- [ ] Mobile support
+- [x] Mobile support
 
 ## For beta release
 
