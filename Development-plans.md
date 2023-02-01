@@ -4,7 +4,7 @@
 
 - [x] Custom avatar
 - [x] Undo chat actions (add, edit, delete)
-- [ ] Move chat items
+- [ ] ~Move chat items~
 - [x] Renderer configuration
 
 ### Improvements
